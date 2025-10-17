@@ -1,0 +1,51 @@
+.task-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 736px;
+  height: 72px;
+  border-radius: 8px;
+  background-color: #262626;
+  color: #f2f2f2;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+}
+
+
+.task-text {
+  flex: 1;                  /* ocupa o espaço restante */
+  margin: 0;
+  overflow-wrap: break-word; /* quebra linha se estiver grande */
+  text-align: left;          /* texto inicia à direita do botão */
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  line-height: 140%;   
+  word-wrap: break-word;       
+  white-space: normal;
+  color: #F2F2F2;
+}
+
+.task-text.done {
+  text-decoration: line-through; /* linha no meio do texto */
+  color: #808080;                /* cor cinza para tarefas concluídas */
+}
+
+.check-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: filter 0.2s;
+  margin-left: 16px;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: filter 0.2s;
+  margin-right: 16px;
+}
+
+task-text {
+  margin-left: 16px;
+}

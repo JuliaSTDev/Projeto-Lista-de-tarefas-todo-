@@ -1,0 +1,33 @@
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #1a1a1a; /* opcional: aplica direto aqui também */
+}
+
+.InputWrapper {
+  margin-top: -27px;
+  width: 100%;
+  text-align: center;
+}
+
+.CountWrapper {
+  margin-top: 64px;
+}
+
+.NoTaskWrapper {
+  width: 100%;
+  text-align: center;
+  margin-top: 24px;
+}
+
+.TaskListWrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  margin-top: 24px;
+}
